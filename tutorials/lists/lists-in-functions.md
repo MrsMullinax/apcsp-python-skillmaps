@@ -71,4 +71,14 @@ hint~
 
 ## Done @showdialog
 
-You wrote a function with a list parameter, a loop and an ``if``. That is exactly what the Create task asks you to show. Next, use it in a game!
+You wrote a function with a list parameter, a loop and an ``if``. That is exactly what the Create task asks you to show.
+
+## Screenshot your code @showdialog
+
+**Checkpoint:** Take a screenshot that shows your ``count_above`` function, the two calls, **and** the simulator showing a result. Turn it in on Google Classroom.
+
+- Windows: press ``Windows + Shift + S``
+- Chromebook: press ``Ctrl + Shift + Show windows``
+- Mac: press ``Cmd + Shift + 4``
+
+Then click **Done** to unlock your certificate.

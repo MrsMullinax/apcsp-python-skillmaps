@@ -55,7 +55,7 @@
 
 ## lists
 * name: Lists and Traversals in Python
-* description: Store many values in a list, loop through it, and write a function that takes a list. Ends with the Coin Sweep mini-game.
+* description: Store many values in a list, loop through it, and write a function that takes a list. Bonus: the Coin Sweep mini-game.
 
 ### list-1-make
 
@@ -64,7 +64,7 @@
 * description: Create a list, find its length, and read and change items. Python starts at index 0!
 * tags: python, lists, index
 * next: list-2-traverse
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity1
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/make-a-list
 
 ### list-2-traverse
 
@@ -73,27 +73,17 @@
 * description: Loop through every item to find a total and the biggest value.
 * tags: python, lists, loops, traversal
 * next: list-3-function
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity2
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/traverse-a-list
 * allowcodecarryover: false
 
 ### list-3-function
 
 * name: Lists in Functions
 * type: tutorial
-* description: Write a function with a list parameter, a loop, and an if. Then reuse it.
+* description: Write a function with a list parameter, a loop, and an if. Then reuse it. Ends with your screenshot checkpoint.
 * tags: python, lists, functions, abstraction
-* next: list-4-game
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity3
-* allowcodecarryover: false
-
-### list-4-game
-
-* name: Mini-game: Coin Sweep
-* type: tutorial
-* description: Use your list skills to build a game. Sweep up the coins before time runs out!
-* tags: python, lists, game
 * next: list-finish
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity4
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/lists-in-functions
 * allowcodecarryover: false
 
 ### list-finish
@@ -101,3 +91,13 @@
 * type: certificate
 * kind: completion
 * url: https://raw.githubusercontent.com/MrsMullinax/apcsp-python-skillmaps/main/certificates/lists-certificate.pdf
+* next: list-bonus-game
+
+### list-bonus-game
+
+* name: Bonus: Coin Sweep
+* type: tutorial
+* description: Optional! Use your list skills in a game. Sweep up the coins before time runs out.
+* tags: python, lists, game, bonus
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/bonus-coin-sweep
+* allowcodecarryover: false

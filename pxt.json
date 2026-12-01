@@ -14,10 +14,10 @@
         "tutorials/variables/change-a-value.md",
         "tutorials/variables/ask-the-player.md",
         "tutorials/variables/checkpoint-trace-it.md",
-        "tutorials/lists/activity1.md",
-        "tutorials/lists/activity2.md",
-        "tutorials/lists/activity3.md",
-        "tutorials/lists/activity4.md"
+        "tutorials/lists/make-a-list.md",
+        "tutorials/lists/traverse-a-list.md",
+        "tutorials/lists/lists-in-functions.md",
+        "tutorials/lists/bonus-coin-sweep.md"
     ],
     "preferredEditor": "pyprj",
     "supportedTargets": [
