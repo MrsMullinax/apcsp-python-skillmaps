@@ -123,4 +123,14 @@ Play your game! Can you clear all 10 coins?
 
 ## Level up @showdialog
 
-Challenge: change the magnet so it only collects a coin **if** your score is below 5 **or** the coin is very close (less than 10 pixels). Show your teacher your game to finish the Lists path.
+Challenge: change the magnet so it only collects a coin **if** your score is below 5 **or** the coin is very close (less than 10 pixels). Try it, then go to the last step to turn in your work.
+
+## Screenshot your code @showdialog
+
+**Checkpoint:** Take a screenshot that shows your finished code **and** the game running, then turn it in on Google Classroom.
+
+- Windows: press ``Windows + Shift + S``
+- Chromebook: press ``Ctrl + Shift + Show windows``
+- Mac: press ``Cmd + Shift + 4``
+
+Then click **Done** to unlock your certificate.

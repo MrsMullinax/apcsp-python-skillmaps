@@ -68,4 +68,14 @@ hint~
 
 ## Exit ticket @showdialog
 
-Show your teacher your three predictions to finish the checkpoint.
+In the code editor, type your three predictions as comments, like ``# Trace 1: b is 5``. You will screenshot them in the next step.
+
+## Screenshot your code @showdialog
+
+**Checkpoint:** Take a screenshot that shows your three predictions in the code editor, then turn it in on Google Classroom.
+
+- Windows: press ``Windows + Shift + S``
+- Chromebook: press ``Ctrl + Shift + Show windows``
+- Mac: press ``Cmd + Shift + 4``
+
+Then click **Done** to unlock your certificate.
