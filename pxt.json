@@ -1,0 +1,21 @@
+{
+    "name": "apcsp-python-variables",
+    "description": "AP CSP Python skill map: Variables",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/variables/activity1.md",
+        "tutorials/variables/activity2.md",
+        "tutorials/variables/activity3.md",
+        "tutorials/variables/activity4.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
