@@ -1,5 +1,6 @@
 {
     "name": "apcsp-python-variables",
+    "version": "0.0.1",
     "description": "AP CSP Python skill map: Variables",
     "dependencies": {
         "device": "*"
