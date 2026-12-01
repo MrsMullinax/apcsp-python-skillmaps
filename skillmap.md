@@ -15,7 +15,7 @@
 * description: Create variables, give them values, and show them on screen.
 * tags: python, variables, assignment
 * next: var-2-update
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/activity1
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/store-a-value
 
 ### var-2-update
 
@@ -24,7 +24,7 @@
 * description: Update a variable when a button is pressed. Reassignment, not equality!
 * tags: python, variables, reassignment
 * next: var-3-input
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/activity2
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/change-a-value
 * allowcodecarryover: false
 
 ### var-3-input
@@ -34,7 +34,7 @@
 * description: Store user input in a variable and join strings together.
 * tags: python, variables, input, strings
 * next: var-4-checkpoint
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/activity3
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/ask-the-player
 * allowcodecarryover: false
 
 ### var-4-checkpoint
@@ -44,7 +44,7 @@
 * description: AP-style practice. Predict what the code displays before you run it.
 * tags: python, variables, checkpoint
 * next: var-finish
-* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/activity4
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/checkpoint-trace-it
 * allowcodecarryover: false
 
 ### var-finish
