@@ -12,7 +12,11 @@
         "tutorials/variables/activity1.md",
         "tutorials/variables/activity2.md",
         "tutorials/variables/activity3.md",
-        "tutorials/variables/activity4.md"
+        "tutorials/variables/activity4.md",
+        "tutorials/lists/activity1.md",
+        "tutorials/lists/activity2.md",
+        "tutorials/lists/activity3.md",
+        "tutorials/lists/activity4.md"
     ],
     "preferredEditor": "pyprj",
     "supportedTargets": [

@@ -1,7 +1,7 @@
 # apcsp-python-variables
 
-* name: AP CSP Python: Variables
-* description: Practice storing, changing, and using variables in Python while you build a tiny Arcade game. Pairs with Goldie's Python Lesson 1 (Variables).
+* name: AP CSP Python
+* description: Build Python skills one path at a time: Variables, then Lists and Traversals. Each path ends with a checkpoint or mini-game.
 * infoUrl: https://github.com/MrsMullinax/apcsp-python-skillmaps#readme
 
 ## variables
@@ -52,3 +52,52 @@
 * type: certificate
 * kind: completion
 * url: https://raw.githubusercontent.com/MrsMullinax/apcsp-python-skillmaps/main/certificates/variables-certificate.pdf
+
+## lists
+* name: Lists and Traversals in Python
+* description: Store many values in a list, loop through it, and write a function that takes a list. Ends with the Coin Sweep mini-game.
+
+### list-1-make
+
+* name: Make a List
+* type: tutorial
+* description: Create a list, find its length, and read and change items. Python starts at index 0!
+* tags: python, lists, index
+* next: list-2-traverse
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity1
+
+### list-2-traverse
+
+* name: Traverse a List
+* type: tutorial
+* description: Loop through every item to find a total and the biggest value.
+* tags: python, lists, loops, traversal
+* next: list-3-function
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity2
+* allowcodecarryover: false
+
+### list-3-function
+
+* name: Lists in Functions
+* type: tutorial
+* description: Write a function with a list parameter, a loop, and an if. Then reuse it.
+* tags: python, lists, functions, abstraction
+* next: list-4-game
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity3
+* allowcodecarryover: false
+
+### list-4-game
+
+* name: Mini-game: Coin Sweep
+* type: tutorial
+* description: Use your list skills to build a game. Sweep up the coins before time runs out!
+* tags: python, lists, game
+* next: list-finish
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/lists/activity4
+* allowcodecarryover: false
+
+### list-finish
+
+* type: certificate
+* kind: completion
+* url: https://raw.githubusercontent.com/MrsMullinax/apcsp-python-skillmaps/main/certificates/lists-certificate.pdf

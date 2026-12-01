@@ -2,11 +2,16 @@
 
 Custom MakeCode Arcade skill maps for AP Computer Science Principles, taught in Python.
 
-## Variables
+## Paths
+
+- Variables: Store a Value, Change a Value, Ask the Player, Checkpoint: Trace It
+- Lists and Traversals: Make a List, Traverse a List, Lists in Functions, Mini-game: Coin Sweep
+
+## Link
 
 Student link: https://arcade.makecode.com/skillmap#github:MrsMullinax/apcsp-python-skillmaps/skillmap.md
 
-Four short Python tutorials (Store a Value, Change a Value, Ask the Player, Checkpoint: Trace It) and a completion certificate.
+Each path ends with a completion certificate.
 
 ## Editing
 
