@@ -2,6 +2,10 @@
 
 ### @explicitHints true
 
+```python-template
+# Your code goes here
+```
+
 ## Welcome @showdialog
 
 A **variable** is a named place in memory that holds a value.
@@ -49,7 +53,3 @@ game.splash("Player: " + player_name)
 
 You stored two values in two variables and displayed them.
 Next you will **change** a variable while the game runs.
-
-```python-template
-# Your code goes here
-```

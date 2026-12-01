@@ -2,6 +2,10 @@
 
 ### @explicitHints true
 
+```python-template
+# Your code goes here
+```
+
 ## Input @showdialog
 
 Programs often get values from the user and store them in variables.
@@ -39,7 +43,3 @@ game.splash(name + " will be " + str(next_year))
 
 You used input, string concatenation, and a variable computed from another variable.
 Next is the checkpoint.
-
-```python-template
-# Your code goes here
-```

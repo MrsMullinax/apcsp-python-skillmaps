@@ -2,6 +2,10 @@
 
 ### @explicitHints true
 
+```python-template
+# Your code goes here
+```
+
 ## Reassignment @showdialog
 
 A variable can hold only **one** value at a time.
@@ -56,7 +60,3 @@ hint~
 
 ``clicks = clicks + 1`` is **not** a math equation. Python evaluates the right side first,
 using the current value, then stores the result back in ``clicks``.
-
-```python-template
-# Your code goes here
-```

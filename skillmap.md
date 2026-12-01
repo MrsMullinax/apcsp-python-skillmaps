@@ -25,6 +25,7 @@
 * tags: python, variables, reassignment
 * next: var-3-input
 * url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/activity2
+* allowcodecarryover: false
 
 ### var-3-input
 
@@ -34,6 +35,7 @@
 * tags: python, variables, input, strings
 * next: var-4-checkpoint
 * url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/activity3
+* allowcodecarryover: false
 
 ### var-4-checkpoint
 
@@ -43,6 +45,7 @@
 * tags: python, variables, checkpoint
 * next: var-finish
 * url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/variables/activity4
+* allowcodecarryover: false
 
 ### var-finish
 

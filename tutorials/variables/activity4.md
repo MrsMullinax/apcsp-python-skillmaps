@@ -2,6 +2,10 @@
 
 ### @explicitHints true
 
+```python-template
+# Trace the code in each step
+```
+
 ## Checkpoint @showdialog
 
 On the AP exam you trace code by hand. For each step, **write your prediction on paper first**,
@@ -65,7 +69,3 @@ hint~
 ## Exit ticket @showdialog
 
 Show your teacher your three predictions to finish the checkpoint.
-
-```python-template
-# Trace the code in each step
-```
