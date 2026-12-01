@@ -1,7 +1,7 @@
 # apcsp-python-variables
 
 * name: AP CSP Python
-* description: Build Python skills one path at a time: Variables, then Lists and Traversals. Each path ends with a checkpoint or mini-game.
+* description: Build Python skills one path at a time: Variables, then Lists and Traversals. Each path ends with a screenshot checkpoint and a certificate. Bonus games come after.
 * infoUrl: https://github.com/MrsMullinax/apcsp-python-skillmaps#readme
 
 ## variables
