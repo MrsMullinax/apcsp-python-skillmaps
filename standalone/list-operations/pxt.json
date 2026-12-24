@@ -1,0 +1,23 @@
+{
+    "name": "apcsp-list-operations",
+    "version": "0.0.1",
+    "description": "List Operations",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/list-operations/append-and-insert.md",
+        "tutorials/list-operations/remove-and-read.md",
+        "tutorials/list-operations/index-errors-and-ap-pseudocode.md",
+        "tutorials/list-operations/checkpoint-list-trace.md",
+        "tutorials/list-operations/bonus-to-do.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
