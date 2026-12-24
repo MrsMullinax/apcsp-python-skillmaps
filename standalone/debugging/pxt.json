@@ -1,0 +1,24 @@
+{
+    "name": "apcsp-debugging",
+    "version": "0.0.1",
+    "description": "Debugging Python",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/debugging/syntax-errors.md",
+        "tutorials/debugging/logic-errors.md",
+        "tutorials/debugging/runtime-errors.md",
+        "tutorials/debugging/debugging-routine.md",
+        "tutorials/debugging/checkpoint-fix-five.md",
+        "tutorials/debugging/bonus-bug-hunt.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
