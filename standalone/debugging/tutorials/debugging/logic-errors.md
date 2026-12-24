@@ -63,6 +63,16 @@ The first test is True for 95, so "Hot" never shows. Check the larger value firs
 
 hint~
 
+## Your turn: Break it, then fix it
+
+Take the passing-score program from Conditionals and add a logic error (for example change ``>=`` to ``>``). Find an input that **shows** the bug.
+
+~hint Show the answer
+
+The input exactly at the cutoff (like 70) shows the difference.
+
+hint~
+
 ## Done @showdialog
 
 Logic errors need a test with a known answer.

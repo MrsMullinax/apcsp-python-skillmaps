@@ -56,6 +56,16 @@ else:
 
 hint~
 
+## Your turn: Translate it
+
+Write three Python list lines and rewrite each in AP Pseudocode (remember the first index is 1 there). Swap with a partner and check.
+
+~hint Show the answer
+
+Python ``nums[0]`` is AP ``nums[1]``. Python ``nums.append(5)`` is AP ``APPEND(nums, 5)``.
+
+hint~
+
 ## Done @showdialog
 
 Next is the checkpoint.

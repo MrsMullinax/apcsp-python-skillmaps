@@ -51,6 +51,16 @@ game.splash(str(x))
 
 hint~
 
+## Your turn: Trace your own
+
+Write a loop of 3 lines. Make a trace table for it by hand, then add ``game.splash`` lines to check your table.
+
+~hint Show the answer
+
+Each splash should match one row of the table.
+
+hint~
+
 ## Done @showdialog
 
 Next is the checkpoint, where you fix five buggy programs.

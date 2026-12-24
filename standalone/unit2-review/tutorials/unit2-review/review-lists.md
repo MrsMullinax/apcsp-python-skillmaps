@@ -75,6 +75,16 @@ game.splash(str(len(names)))
 
 hint~
 
+## Your turn: Write your own
+
+Make a list of 4 numbers. Use ``append``, ``insert``, and ``remove_at`` once each, writing the list after every line **before** you run it.
+
+~hint Show the answer
+
+Compare your written lists to the real output. Where did they differ?
+
+hint~
+
 ## Done @showdialog
 
 Next, loops.

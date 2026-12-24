@@ -82,6 +82,16 @@ game.splash(str(m(m(1, 2), 3)))
 
 hint~
 
+## Your turn: Write your own
+
+Write a function with **two parameters** and a ``return``. Call it three times with different arguments. Predict all three results, then run it.
+
+~hint Show the answer
+
+Example: ``def pay(rate: number, hours: number): return rate * hours``.
+
+hint~
+
 ## Done @showdialog
 
 Next, lists.

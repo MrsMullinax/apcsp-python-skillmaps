@@ -59,6 +59,16 @@ Check the length first: ``if len(scores) > 0:`` before dividing.
 
 hint~
 
+## Your turn: Break it, then fix it
+
+Write a program that crashes when the player types 0. Then fix it with an ``if``.
+
+~hint Show the answer
+
+Dividing by the number the player typed is a common example. Check ``if number != 0:`` first.
+
+hint~
+
 ## Done @showdialog
 
 Next, learn a routine that finds any kind of bug.

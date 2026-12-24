@@ -52,6 +52,118 @@ game.splash(str(nums))
 
 hint~
 
+## Now make it a game @showdialog
+
+**Game: Fill the Bag.** Use what you just learned to finish a small game. Each step adds to the same program, so replace your code each time.
+
+## Set the scene
+
+**Background:** ``bg = image.create(160, 120)`` makes a blank picture the size of the screen. ``bg.fill(9)`` paints it light blue, and ``bg.fill_rect(0, 100, 160, 20, 7)`` paints a green strip of ground. ``scene.set_background_image(bg)`` puts it behind everything. Colors are numbers: 1 white, 2 red, 5 yellow, 7 green, 8 blue, 9 light blue, 10 purple, 15 black.
+
+**Sprite:** a sprite is a picture that can move. ``sprites.create(image.create(10, 10), SpriteKind.player)`` makes a 10 by 10 square, and ``hero.image.fill(2)`` paints it red. The **kind** (``player``, ``food``, ``enemy``) tells the game what the sprite is, so it can react when two kinds touch. ``controller.move_sprite(hero)`` lets the arrow keys move it.
+
+Run it and move your red hero around.
+
+```python
+bg = image.create(160, 120)
+bg.fill(9)
+bg.fill_rect(0, 100, 160, 20, 7)
+scene.set_background_image(bg)
+hero = sprites.create(image.create(10, 10), SpriteKind.player)
+hero.image.fill(2)
+hero.set_position(20, 90)
+controller.move_sprite(hero)
+hero.set_stay_in_screen(True)
+
+for i in range(6):
+    coin = sprites.create(image.create(6, 6), SpriteKind.food)
+    coin.image.fill(5)
+    coin.set_position(30 + i * 20, randint(30, 85))
+bag = []
+```
+
+## Add the rule
+
+Your ``bag`` starts as an **empty list**. Every coin you touch is **appended** to it, and the score shows ``len(bag)``.
+
+```python
+bg = image.create(160, 120)
+bg.fill(9)
+bg.fill_rect(0, 100, 160, 20, 7)
+scene.set_background_image(bg)
+hero = sprites.create(image.create(10, 10), SpriteKind.player)
+hero.image.fill(2)
+hero.set_position(20, 90)
+controller.move_sprite(hero)
+hero.set_stay_in_screen(True)
+
+for i in range(6):
+    coin = sprites.create(image.create(6, 6), SpriteKind.food)
+    coin.image.fill(5)
+    coin.set_position(30 + i * 20, randint(30, 85))
+bag = []
+
+def on_coin(sprite, other_sprite):
+    other_sprite.destroy()
+    bag.append("coin")
+    info.set_score(len(bag))
+sprites.on_overlap(SpriteKind.player, SpriteKind.food, on_coin)
+```
+
+~hint Show the answer
+
+Coins disappear when you touch them and the score goes up.
+
+hint~
+
+## Win or lose
+
+A check runs every half second and ends the game when the bag has 6 items. You have 20 seconds.
+
+```python
+bg = image.create(160, 120)
+bg.fill(9)
+bg.fill_rect(0, 100, 160, 20, 7)
+scene.set_background_image(bg)
+hero = sprites.create(image.create(10, 10), SpriteKind.player)
+hero.image.fill(2)
+hero.set_position(20, 90)
+controller.move_sprite(hero)
+hero.set_stay_in_screen(True)
+
+for i in range(6):
+    coin = sprites.create(image.create(6, 6), SpriteKind.food)
+    coin.image.fill(5)
+    coin.set_position(30 + i * 20, randint(30, 85))
+bag = []
+
+def on_coin(sprite, other_sprite):
+    other_sprite.destroy()
+    bag.append("coin")
+    info.set_score(len(bag))
+sprites.on_overlap(SpriteKind.player, SpriteKind.food, on_coin)
+
+def check_bag():
+    if len(bag) >= 6:
+        game.over(True, effects.confetti)
+
+game.on_update_interval(500, check_bag)
+
+info.start_countdown(20)
+```
+
+~hint Show the answer
+
+Collect all six coins in time to win.
+
+hint~
+
+## Your turn
+
+- Insert a ``"gem"`` at the **front** of the bag when the game starts (``bag.insert(0, "gem")``). What is ``len(bag)`` now?
+- Make a purple sprite that appends ``"gem"`` and counts as 2 points.
+- AP Pseudocode check: write ``APPEND(bag, "coin")`` and ``INSERT(bag, 1, "gem")`` in your own words.
+
 ## Done @showdialog
 
 You added items with append and insert.

@@ -80,6 +80,16 @@ game.splash(str(best))
 
 hint~
 
+## Your turn: Write your own
+
+Write a loop that adds up the even numbers from 2 to 10. Predict the total, then run it. Then change the loop to use ``while`` instead of ``for``.
+
+~hint Show the answer
+
+``total`` ends at **30** (2 + 4 + 6 + 8 + 10).
+
+hint~
+
 ## Done @showdialog
 
 Next is the mixed checkpoint.

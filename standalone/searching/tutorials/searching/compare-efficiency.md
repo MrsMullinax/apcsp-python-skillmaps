@@ -59,6 +59,16 @@ Usually just use linear search. Sorting first costs more than one linear pass. B
 
 hint~
 
+## Your turn: Predict the steps
+
+A sorted list has 64 items. About how many steps does binary search need at most? What about linear search?
+
+~hint Show the answer
+
+Binary: about 6 or 7. Linear: up to 64.
+
+hint~
+
 ## Done @showdialog
 
 Next is the checkpoint.

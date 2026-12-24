@@ -46,6 +46,16 @@ Throwing away half only makes sense if you know every item on one side is bigger
 
 hint~
 
+## Your turn: Search a new list
+
+Write a sorted list of 9 numbers. Pick a target. List the middle items a binary search would check, then count how many a linear search would check.
+
+~hint Show the answer
+
+Binary search needs at most 4 checks for 9 items.
+
+hint~
+
 ## Done @showdialog
 
 Next, count the steps and compare.

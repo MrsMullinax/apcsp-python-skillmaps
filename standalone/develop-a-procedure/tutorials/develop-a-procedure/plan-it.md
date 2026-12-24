@@ -54,6 +54,16 @@ Input: a string ``word``. Process: loop through each letter and add 1 if it is a
 
 hint~
 
+## Your turn: Plan your own
+
+Plan a procedure ``total_price(prices, tax)``. Write the input, process, output, and three test rows.
+
+~hint Show the answer
+
+Input: a list of prices and a tax number. Process: loop adding prices, then multiply by tax. Output: return the total.
+
+hint~
+
 ## Done @showdialog
 
 A plan with input, process, output, and a test table makes coding much easier.

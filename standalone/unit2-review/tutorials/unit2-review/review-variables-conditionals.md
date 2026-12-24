@@ -85,6 +85,16 @@ else:
 
 hint~
 
+## Your turn: Write your own
+
+Write **two** trace questions like these for a partner: one with a variable that changes and one with an ``if``/``elif``/``else``. Write the answer on a separate paper, then trade and solve each other's.
+
+~hint Show the answer
+
+A good question has an answer you can check by running the code.
+
+hint~
+
 ## Done @showdialog
 
 Next, functions.

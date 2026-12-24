@@ -55,6 +55,16 @@ Indent the second line by four spaces.
 
 hint~
 
+## Your turn: Break it, then fix it
+
+Write a short program of 3 lines. Add **one** syntax error. Trade with a partner and fix each other's. Tell your partner which line to look at only if they are stuck.
+
+~hint Show the answer
+
+Common choices: a missing colon, a missing quote, or a missing indent.
+
+hint~
+
 ## Done @showdialog
 
 Syntax errors stop the program before it starts. Read the error panel and look at the line it points to.

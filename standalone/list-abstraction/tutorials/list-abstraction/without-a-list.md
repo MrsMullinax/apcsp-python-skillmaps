@@ -48,6 +48,16 @@ No. You would need 100 variables and a very long ``total`` line. The code does n
 
 hint~
 
+## Your turn: Count the changes
+
+Write down every line you would have to change to add a 6th score to the five-variable program. Then write how many lines change in the list version.
+
+~hint Show the answer
+
+Five-variable: add a variable, change the total line, and change the divisor (3 changes). List version: add one number to the list (1 change).
+
+hint~
+
 ## Done @showdialog
 
 Many separate variables make code long and hard to change.
