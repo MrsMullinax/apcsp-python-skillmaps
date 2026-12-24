@@ -1,0 +1,21 @@
+{
+    "name": "apcsp-event-handlers",
+    "version": "0.0.1",
+    "description": "Event Handlers vs Your Own Procedures",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/event-handlers/what-is-an-event-handler.md",
+        "tutorials/event-handlers/your-own-procedure.md",
+        "tutorials/event-handlers/checkpoint-which-counts.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
