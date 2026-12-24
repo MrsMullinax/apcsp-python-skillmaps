@@ -1,0 +1,23 @@
+{
+    "name": "apcsp-unit2-review",
+    "version": "0.0.1",
+    "description": "Unit 2 Python Review",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/unit2-review/review-variables-conditionals.md",
+        "tutorials/unit2-review/review-functions.md",
+        "tutorials/unit2-review/review-lists.md",
+        "tutorials/unit2-review/review-loops.md",
+        "tutorials/unit2-review/checkpoint-mixed.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
