@@ -1,0 +1,23 @@
+{
+    "name": "apcsp-searching",
+    "version": "0.0.1",
+    "description": "Searching Lists",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/searching/linear-search.md",
+        "tutorials/searching/binary-search-by-hand.md",
+        "tutorials/searching/compare-efficiency.md",
+        "tutorials/searching/checkpoint-search.md",
+        "tutorials/searching/bonus-guess-with-halving.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
