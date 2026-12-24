@@ -48,13 +48,13 @@ Predict what the screen shows, then run it.
 
 ```python
 nums = [3, 6, 9]
-nums.insert(1, 4)
-game.splash(str(nums))
+nums.insert_at(1, 4)
+game.splash(nums.join(", "))
 ```
 
 ~hint Show the answer
 
-**[3, 4, 6, 9]**.
+**3, 4, 6, 9**.
 
 hint~
 
@@ -77,7 +77,7 @@ hint~
 
 ## Your turn: Write your own
 
-Make a list of 4 numbers. Use ``append``, ``insert``, and ``remove_at`` once each, writing the list after every line **before** you run it.
+Make a list of 4 numbers. Use ``append``, ``insert_at``, and ``remove_at`` once each, writing the list after every line **before** you run it.
 
 ~hint Show the answer
 

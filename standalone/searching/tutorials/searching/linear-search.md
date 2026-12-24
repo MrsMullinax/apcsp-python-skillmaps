@@ -25,7 +25,7 @@ game.splash(str(find([8, 3, 9, 4], 5)))
 
 ~hint Show the answer
 
-**True** then **False**. A ``return`` inside the loop ends the search as soon as it finds the target.
+**true** then **false**. (Standard Python writes them with a capital letter.) A ``return`` inside the loop ends the search as soon as it finds the target.
 
 hint~
 

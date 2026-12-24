@@ -12,7 +12,7 @@ A **syntax error** means the code breaks the language rules, so the program will
 
 ## Missing colon
 
-Fix the error.
+Type this in exactly, then fix the error.
 
 ```text
 score = 5
@@ -28,7 +28,7 @@ hint~
 
 ## Missing quote
 
-Fix the error.
+Type this in exactly, then fix the error.
 
 ```text
 game.splash("Hello)
@@ -42,7 +42,7 @@ hint~
 
 ## Indentation
 
-Fix the error. The body of an ``if`` must be indented.
+Type this in exactly, then fix the error. The body of an ``if`` must be indented.
 
 ```text
 if True:

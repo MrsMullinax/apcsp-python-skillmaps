@@ -35,17 +35,17 @@ hint~
 
 ## Binary step count
 
-Binary search halves the list each step. Fill in the table of worst-case steps.
+Binary search halves the list each step. Fill in the table with the most items each search might check.
 
 | List size | Linear | Binary |
 |---|---|---|
-| 8 | 8 | 3 |
+| 8 | 8 | 4 |
 | 16 | 16 | ? |
 | 1000 | 1000 | ? |
 
 ~hint Show the answer
 
-16 items: **4** steps (16, 8, 4, 2, 1 halvings). 1000 items: about **10** steps, since 2 to the 10th power is 1024.
+16 items: **5** checks (16, 8, 4, 2, 1 items left). 1000 items: **10** checks, since 2 to the 10th power is 1024.
 
 hint~
 
@@ -65,7 +65,7 @@ A sorted list has 64 items. About how many steps does binary search need at most
 
 ~hint Show the answer
 
-Binary: about 6 or 7. Linear: up to 64.
+Binary: up to 7. Linear: up to 64.
 
 hint~
 

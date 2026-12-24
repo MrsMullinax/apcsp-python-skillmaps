@@ -10,7 +10,11 @@
 
 Each program has **one** bug. Name the type (syntax, logic, or run-time), then fix it. Fix them all in the editor, one after another.
 
+Programs 4 and 5 would stop standard Python. MakeCode keeps going, so look closely at the code and the screen.
+
 ## Program 1
+
+Type this in exactly.
 
 ```text
 if 5 > 3
@@ -24,6 +28,8 @@ Syntax: missing ``:``.
 hint~
 
 ## Program 2
+
+Type this in exactly.
 
 ```text
 n = 4
@@ -63,7 +69,7 @@ game.splash(word[3])
 
 ~hint Show the answer
 
-Run-time: index 3 does not exist. Use ``word[2]``.
+Run-time: index 3 does not exist, so MakeCode shows a blank message. Use ``word[2]``.
 
 hint~
 
@@ -76,7 +82,7 @@ game.splash("Age: " + age)
 
 ~hint Show the answer
 
-Run-time: use ``str(age)``.
+Run-time in standard Python: a string and a number cannot be joined. Use ``str(age)``.
 
 hint~
 

@@ -8,19 +8,23 @@
 
 ## Start here @showdialog
 
-``append`` adds to the **end**. ``insert(index, value)`` adds at a **position** and pushes the rest over.
+``append`` adds to the **end**. ``insert_at(index, value)`` adds at a **position** and pushes the rest over.
+
+MakeCode names this ``insert_at``. In standard Python the same tool is named ``insert``.
+
+To show a whole list, use ``fruits.join(", ")``. It joins the items into one string with a comma between them.
 
 ## Append
 
 ```python
 fruits = ["apple", "banana"]
 fruits.append("cherry")
-game.splash(str(fruits))
+game.splash(fruits.join(", "))
 ```
 
 ~hint Show the answer
 
-**[apple, banana, cherry]**. In AP Pseudocode this is ``APPEND(fruits, "cherry")``.
+**apple, banana, cherry**. In AP Pseudocode this is ``APPEND(fruits, "cherry")``.
 
 hint~
 
@@ -28,13 +32,13 @@ hint~
 
 ```python
 fruits = ["apple", "banana"]
-fruits.insert(0, "kiwi")
-game.splash(str(fruits))
+fruits.insert_at(0, "kiwi")
+game.splash(fruits.join(", "))
 ```
 
 ~hint Show the answer
 
-**[kiwi, apple, banana]**. Index 0 is the front. The old items slide right.
+**kiwi, apple, banana**. Index 0 is the front. The old items slide right.
 
 hint~
 
@@ -42,13 +46,13 @@ hint~
 
 ```python
 nums = [10, 20, 40]
-nums.insert(2, 30)
-game.splash(str(nums))
+nums.insert_at(2, 30)
+game.splash(nums.join(", "))
 ```
 
 ~hint Show the answer
 
-**[10, 20, 30, 40]**. ``30`` goes into index 2.
+**10, 20, 30, 40**. ``30`` goes into index 2.
 
 hint~
 
@@ -79,12 +83,12 @@ for i in range(6):
     coin = sprites.create(image.create(6, 6), SpriteKind.food)
     coin.image.fill(5)
     coin.set_position(30 + i * 20, randint(30, 85))
-bag = []
+bag: List[str] = []
 ```
 
 ## Add the rule
 
-Your ``bag`` starts as an **empty list**. Every coin you touch is **appended** to it, and the score shows ``len(bag)``.
+Your ``bag`` starts as an **empty list**. ``List[str]`` tells MakeCode that it will hold strings. Every coin you touch is **appended** to it, and the score shows ``len(bag)``.
 
 ```python
 bg = image.create(160, 120)
@@ -101,7 +105,7 @@ for i in range(6):
     coin = sprites.create(image.create(6, 6), SpriteKind.food)
     coin.image.fill(5)
     coin.set_position(30 + i * 20, randint(30, 85))
-bag = []
+bag: List[str] = []
 
 def on_coin(sprite, other_sprite):
     other_sprite.destroy()
@@ -135,7 +139,7 @@ for i in range(6):
     coin = sprites.create(image.create(6, 6), SpriteKind.food)
     coin.image.fill(5)
     coin.set_position(30 + i * 20, randint(30, 85))
-bag = []
+bag: List[str] = []
 
 def on_coin(sprite, other_sprite):
     other_sprite.destroy()
@@ -160,7 +164,7 @@ hint~
 
 ## Your turn
 
-- Insert a ``"gem"`` at the **front** of the bag when the game starts (``bag.insert(0, "gem")``). What is ``len(bag)`` now?
+- Insert a ``"gem"`` at the **front** of the bag when the game starts (``bag.insert_at(0, "gem")``). What is ``len(bag)`` now?
 - Make a purple sprite that appends ``"gem"`` and counts as 2 points.
 - AP Pseudocode check: write ``APPEND(bag, "coin")`` and ``INSERT(bag, 1, "gem")`` in your own words.
 

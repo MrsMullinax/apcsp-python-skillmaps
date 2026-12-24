@@ -30,12 +30,12 @@ hint~
 ```python
 colors = ["red", "green", "blue"]
 colors.pop()
-game.splash(str(colors))
+game.splash(colors.join(", "))
 ```
 
 ~hint Show the answer
 
-**[red, green]**. ``pop()`` removes the last item.
+**red, green**. ``pop()`` removes the last item.
 
 hint~
 
@@ -46,12 +46,12 @@ Remove the item at index 1 with ``remove_at``.
 ```python
 colors = ["red", "green", "blue"]
 colors.remove_at(1)
-game.splash(str(colors))
+game.splash(colors.join(", "))
 ```
 
 ~hint Show the answer
 
-**[red, blue]**. In AP Pseudocode this is ``REMOVE(colors, 2)`` because AP lists start at **1**.
+**red, blue**. In AP Pseudocode this is ``REMOVE(colors, 2)`` because AP lists start at **1**.
 
 hint~
 

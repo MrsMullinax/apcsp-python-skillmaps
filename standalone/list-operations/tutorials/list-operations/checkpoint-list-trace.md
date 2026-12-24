@@ -15,13 +15,13 @@ Trace each program. After every line write what the list looks like. Predict fir
 ```python
 nums = [5, 10, 15]
 nums.append(20)
-nums.insert(1, 7)
-game.splash(str(nums))
+nums.insert_at(1, 7)
+game.splash(nums.join(", "))
 ```
 
 ~hint Show the answer
 
-After append: [5, 10, 15, 20]. After insert at 1: **[5, 7, 10, 15, 20]**.
+After append: [5, 10, 15, 20]. After insert at 1: **5, 7, 10, 15, 20**.
 
 hint~
 
@@ -31,12 +31,12 @@ hint~
 nums = [5, 10, 15, 20]
 nums.pop()
 nums.remove_at(0)
-game.splash(str(nums) + " " + str(len(nums)))
+game.splash(nums.join(", ") + " has " + str(len(nums)))
 ```
 
 ~hint Show the answer
 
-After pop: [5, 10, 15]. After remove_at(0): **[10, 15] 2**.
+After pop: [5, 10, 15]. After remove_at(0): **10, 15 has 2**.
 
 hint~
 
@@ -60,10 +60,10 @@ Write code that makes the list ``[1, 2, 3]``, appends 4, removes the first item,
 nums = [1, 2, 3]
 nums.append(4)
 nums.remove_at(0)
-game.splash(str(nums))
+game.splash(nums.join(", "))
 ```
 
-It shows **[2, 3, 4]**.
+It shows **2, 3, 4**.
 
 hint~
 

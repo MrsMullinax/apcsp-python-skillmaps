@@ -14,6 +14,8 @@ The most common list mistake is using an index that does not exist. And **AP Pse
 
 What goes wrong? **Do not run it yet.** Predict first.
 
+Then run it. MakeCode does not always stop for a bad index, so watch what the screen shows.
+
 ```python
 letters = ["a", "b", "c"]
 game.splash(letters[3])
@@ -21,7 +23,7 @@ game.splash(letters[3])
 
 ~hint Show the answer
 
-The list has indexes 0, 1, 2. Index 3 does not exist, so the program stops with an error. Fix: use ``letters[2]`` or ``letters[len(letters) - 1]``.
+The list has indexes 0, 1, 2. Index 3 does not exist. Standard Python and AP Pseudocode stop with an error. MakeCode keeps going and shows a blank message. Fix: use ``letters[2]`` or ``letters[len(letters) - 1]``.
 
 hint~
 
@@ -37,17 +39,17 @@ hint~
 
 ## Safe reading
 
-Fix the code so it does not crash when the list is empty.
+Fix the code so it never reads an item from an empty list. Standard Python would crash here. MakeCode shows **undefined**.
 
 ```python
-stuff = []
+stuff: List[number] = []
 game.splash(str(stuff[0]))
 ```
 
 ~hint Show the answer
 
 ```python
-stuff = []
+stuff: List[number] = []
 if len(stuff) > 0:
     game.splash(str(stuff[0]))
 else:

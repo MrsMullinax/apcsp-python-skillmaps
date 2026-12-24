@@ -67,12 +67,12 @@ hint~
 squares = []
 for k in range(1, 5):
     squares.append(k * k)
-game.splash(str(squares))
+game.splash(squares.join(", "))
 ```
 
 ~hint Show the answer
 
-**[1, 4, 9, 16]**.
+**1, 4, 9, 16**. ``join`` puts the items into one string so the screen can show them.
 
 hint~
 

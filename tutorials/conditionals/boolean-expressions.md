@@ -21,7 +21,7 @@ game.splash("2 <= 2 is " + str(2 <= 2))
 
 ~hint Show the answer
 
-**True**, **False**, **False**, **True**.
+**true**, **false**, **false**, **true**. (MakeCode shows Booleans in lowercase. Standard Python writes ``True`` and ``False``.)
 
 hint~
 
@@ -37,7 +37,7 @@ game.splash("not a: " + str(not a))
 
 ~hint Show the answer
 
-**False**, **True**, **False**. ``and`` needs both True. ``or`` needs only one. ``not`` flips.
+**false**, **true**, **false**. ``and`` needs both True. ``or`` needs only one. ``not`` flips.
 
 hint~
 
@@ -54,7 +54,7 @@ game.splash("result: " + str(result))
 
 ~hint Show the answer
 
-``x > 5`` is True, ``y < 8`` is False, so the ``and`` part is False. ``x == 6`` is True, so ``not`` makes it False. False or False is **False**.
+``x > 5`` is True, ``y < 8`` is False, so the ``and`` part is False. ``x == 6`` is True, so ``not`` makes it False. False or False is **false** on the screen.
 
 hint~
 
@@ -70,7 +70,7 @@ game.splash("Divisible by 5? " + str(n % 5 == 0))
 
 ~hint Show the answer
 
-**True** then **False**. 12 % 4 is 0, and 12 % 5 is 2.
+**true** then **false**. 12 % 4 is 0, and 12 % 5 is 2.
 
 hint~
 
