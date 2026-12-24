@@ -69,6 +69,119 @@ game.splash(grade_message(40))
 
 hint~
 
+## Now make it a game @showdialog
+
+**Game: Coin Wave.** Use what you just learned to finish a small game. Each step adds to the same program, so replace your code each time.
+
+## Set the scene
+
+Same scene as before: a background picture and a red ``hero`` you move with the arrow keys. Run it and make sure it works.
+
+```python
+bg = image.create(160, 120)
+bg.fill(9)
+bg.fill_rect(0, 100, 160, 20, 7)
+scene.set_background_image(bg)
+hero = sprites.create(image.create(10, 10), SpriteKind.player)
+hero.image.fill(2)
+hero.set_position(20, 90)
+controller.move_sprite(hero)
+hero.set_stay_in_screen(True)
+
+def random_x():
+    return randint(10, 150)
+
+def spawn_coin():
+    coin = sprites.create(image.create(6, 6), SpriteKind.food)
+    coin.image.fill(5)
+    coin.set_position(random_x(), randint(20, 90))
+```
+
+## Add the rule
+
+Helper functions: ``random_x`` **returns** a number, and ``spawn_coin`` **calls** ``random_x``.
+
+```python
+bg = image.create(160, 120)
+bg.fill(9)
+bg.fill_rect(0, 100, 160, 20, 7)
+scene.set_background_image(bg)
+hero = sprites.create(image.create(10, 10), SpriteKind.player)
+hero.image.fill(2)
+hero.set_position(20, 90)
+controller.move_sprite(hero)
+hero.set_stay_in_screen(True)
+
+def random_x():
+    return randint(10, 150)
+
+def spawn_coin():
+    coin = sprites.create(image.create(6, 6), SpriteKind.food)
+    coin.image.fill(5)
+    coin.set_position(random_x(), randint(20, 90))
+
+spawn_coin()
+spawn_coin()
+spawn_coin()
+```
+
+~hint Show the answer
+
+Three coins in random places. Each uses random_x.
+
+hint~
+
+## Win or lose
+
+A third function, ``spawn_wave``, calls ``spawn_coin`` as many times as you ask. Collect the whole wave in 20 seconds.
+
+```python
+bg = image.create(160, 120)
+bg.fill(9)
+bg.fill_rect(0, 100, 160, 20, 7)
+scene.set_background_image(bg)
+hero = sprites.create(image.create(10, 10), SpriteKind.player)
+hero.image.fill(2)
+hero.set_position(20, 90)
+controller.move_sprite(hero)
+hero.set_stay_in_screen(True)
+
+def random_x():
+    return randint(10, 150)
+
+def spawn_coin():
+    coin = sprites.create(image.create(6, 6), SpriteKind.food)
+    coin.image.fill(5)
+    coin.set_position(random_x(), randint(20, 90))
+
+def spawn_wave(count: number):
+    for i in range(count):
+        spawn_coin()
+
+spawn_wave(6)
+
+def on_coin(sprite, other_sprite):
+    other_sprite.destroy()
+    info.change_score_by(1)
+    if len(sprites.all_of_kind(SpriteKind.food)) == 0:
+        game.over(True)
+sprites.on_overlap(SpriteKind.player, SpriteKind.food, on_coin)
+
+info.start_countdown(20)
+```
+
+~hint Show the answer
+
+Six coins appear. Collect them all to win.
+
+hint~
+
+## Your turn
+
+- Call ``spawn_wave(10)`` and make the timer longer.
+- Add a ``random_y`` helper and use it in ``spawn_coin``.
+- Draw a diagram showing which function calls which.
+
 ## Done @showdialog
 
 You used functions that call functions and a library function. Next is the checkpoint.
