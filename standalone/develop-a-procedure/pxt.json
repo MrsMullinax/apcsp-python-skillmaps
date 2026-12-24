@@ -1,0 +1,23 @@
+{
+    "name": "apcsp-develop-a-procedure",
+    "version": "0.0.1",
+    "description": "Develop a Procedure",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/develop-a-procedure/plan-it.md",
+        "tutorials/develop-a-procedure/write-it.md",
+        "tutorials/develop-a-procedure/test-it.md",
+        "tutorials/develop-a-procedure/checkpoint-your-procedure.md",
+        "tutorials/develop-a-procedure/bonus-average.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
