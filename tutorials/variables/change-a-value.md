@@ -50,9 +50,17 @@ def on_a_pressed():
 controller.A.on_event(ControllerButtonEvent.PRESSED, on_a_pressed)
 ```
 
-~hint What does global do?
+**Note: what does ``global clicks`` do?**
 
-``clicks`` is created outside the function. ``global clicks`` tells Python that the function should change that same variable instead of making a new one.
+``clicks`` is created **outside** the function. A function normally works with its own **private** variables. If you wrote ``clicks = clicks + 1`` inside the function without ``global``, Python would treat ``clicks`` as a new private variable and show an error, and your real ``clicks`` would never change.
+
+``global clicks`` tells Python: *use the ``clicks`` that already exists outside this function, and change that one.* You need it whenever a function **changes** (reassigns) a variable made outside it.
+
+~hint Show the answer
+
+Try it: delete the ``global clicks`` line and run the code, then press **A**. What happens?
+
+Without ``global`` the function cannot change the outside ``clicks``, so you get an error. Put the line back to fix it. (Just **reading** an outside variable does not need ``global``.)
 
 hint~
 
