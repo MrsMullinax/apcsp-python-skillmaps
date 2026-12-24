@@ -11,7 +11,7 @@
 A **variable** is a named place in memory that holds a value.
 In this tutorial you will make variables in Python and show their values on the screen.
 
-Keep your **Variable Notes** from class next to you.
+Keep your notes next to you.
 
 ## Make your first variable
 

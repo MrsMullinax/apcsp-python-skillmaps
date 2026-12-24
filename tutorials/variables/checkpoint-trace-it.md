@@ -72,7 +72,7 @@ In the code editor, type your three predictions as comments, like ``# Trace 1: b
 
 ## Screenshot your code @showdialog
 
-**Checkpoint:** Take a screenshot that shows your three predictions in the code editor, then turn it in on Google Classroom.
+**Checkpoint:** Take a screenshot that shows your three predictions in the code editor, then turn it in the way your teacher asks.
 
 - Windows: press ``Windows + Shift + S``
 - Chromebook: press ``Ctrl + Shift + Show windows``

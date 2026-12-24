@@ -62,7 +62,7 @@ In the code editor, run the Coin Flip Simulation with ``range(50)``, and add a c
 
 ## Screenshot your code @showdialog
 
-**Checkpoint:** Take a screenshot that shows your finished code **and** the game running, then turn it in on Google Classroom.
+**Checkpoint:** Take a screenshot that shows your finished code **and** the game running, then turn it in the way your teacher asks.
 
 - Windows: press ``Windows + Shift + S``
 - Chromebook: press ``Ctrl + Shift + Show windows``

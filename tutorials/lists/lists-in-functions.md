@@ -75,7 +75,7 @@ You wrote a function with a list parameter, a loop and an ``if``. That is exactl
 
 ## Screenshot your code @showdialog
 
-**Checkpoint:** Take a screenshot that shows your ``count_above`` function, the two calls, **and** the simulator showing a result. Turn it in on Google Classroom.
+**Checkpoint:** Take a screenshot that shows your ``count_above`` function, the two calls, **and** the simulator showing a result. Turn it in the way your teacher asks.
 
 - Windows: press ``Windows + Shift + S``
 - Chromebook: press ``Ctrl + Shift + Show windows``
