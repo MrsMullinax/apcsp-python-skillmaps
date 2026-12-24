@@ -1,7 +1,7 @@
 # apcsp-python-variables
 
 * name: AP CSP Python
-* description: Build Python skills one path at a time: Variables, Conditionals, Functions, Lists, and Loops. Each path ends with a screenshot checkpoint and a certificate. Bonus games come after.
+* description: Build Python skills one path at a time: Variables, Conditionals, Functions, Lists, Loops, and Simulations. Each path ends with a screenshot checkpoint and a certificate. Bonus games come after.
 * infoUrl: https://github.com/MrsMullinax/apcsp-python-skillmaps#readme
 
 ## variables
@@ -82,8 +82,18 @@
 * type: tutorial
 * description: Choose between many options, and put one conditional inside another.
 * tags: python, conditionals, nested
-* next: cond-4-checkpoint
+* next: cond-3b-boolean
 * url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/conditionals/elif-and-nested
+* allowcodecarryover: false
+
+### cond-3b-boolean
+
+* name: Boolean Expressions
+* type: tutorial
+* description: Evaluate relational and logical expressions by hand.
+* tags: python, conditionals, boolean
+* next: cond-4-checkpoint
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/conditionals/boolean-expressions
 * allowcodecarryover: false
 
 ### cond-4-checkpoint
@@ -141,8 +151,18 @@
 * type: tutorial
 * description: Send a result back from a function.
 * tags: python, functions, return
-* next: func-4-checkpoint
+* next: func-3b-compose
 * url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/functions/return-values
+* allowcodecarryover: false
+
+### func-3b-compose
+
+* name: Functions Using Functions
+* type: tutorial
+* description: Call one function from another and wrap a library function.
+* tags: python, functions, libraries
+* next: func-4-checkpoint
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/functions/functions-calling-functions
 * allowcodecarryover: false
 
 ### func-4-checkpoint
@@ -249,8 +269,18 @@
 * type: tutorial
 * description: Put an if inside a loop and a loop inside a function.
 * tags: python, loops, conditionals
-* next: loop-4-checkpoint
+* next: loop-3b-lists
 * url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/loops/loops-and-ifs
+* allowcodecarryover: false
+
+### loop-3b-lists
+
+* name: Loops and Lists
+* type: tutorial
+* description: Traverse a list, find the biggest item, and build a list in a loop.
+* tags: python, loops, lists, traversal
+* next: loop-4-checkpoint
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/loops/loops-and-lists
 * allowcodecarryover: false
 
 ### loop-4-checkpoint
@@ -279,3 +309,51 @@
 * url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/loops/bonus-countdown
 * allowcodecarryover: false
 
+## simulations
+* name: Simulations in Python
+* description: Use random values to model chance. randint, lists, and counting results. Ends with a screenshot checkpoint and a certificate. Bonus game after.
+
+### sim-1-random
+
+* name: Random Numbers
+* type: tutorial
+* description: Use randint to make results that change every run.
+* tags: python, random, simulation
+* next: sim-2-coin
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/simulations/random-numbers
+
+### sim-2-coin
+
+* name: Coin Flip Simulation
+* type: tutorial
+* description: Repeat an experiment with a loop and count the results in a list.
+* tags: python, random, loops, lists
+* next: sim-3-checkpoint
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/simulations/coin-flip-simulation
+* allowcodecarryover: false
+
+### sim-3-checkpoint
+
+* name: Checkpoint: Simulations
+* type: tutorial
+* description: AP-style practice. List the possible results of random code.
+* tags: python, random, checkpoint
+* next: sim-finish
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/simulations/checkpoint-trace-it
+* allowcodecarryover: false
+
+### sim-finish
+
+* type: certificate
+* kind: completion
+* url: https://raw.githubusercontent.com/MrsMullinax/apcsp-python-skillmaps/main/certificates/simulations-certificate.pdf
+* next: sim-bonus
+
+### sim-bonus
+
+* name: Bonus: Dice Duel
+* type: tutorial
+* description: Optional! Roll two dice against the computer.
+* tags: python, random, game, bonus
+* url: https://github.com/MrsMullinax/apcsp-python-skillmaps/tutorials/simulations/bonus-dice-duel
+* allowcodecarryover: false
