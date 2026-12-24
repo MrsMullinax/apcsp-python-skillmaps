@@ -1,0 +1,23 @@
+{
+    "name": "apcsp-list-abstraction",
+    "version": "0.0.1",
+    "description": "Data Abstraction with Lists",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.py",
+        "main.ts",
+        "README.md",
+        "skillmap.md",
+        "tutorials/list-abstraction/without-a-list.md",
+        "tutorials/list-abstraction/with-a-list.md",
+        "tutorials/list-abstraction/explain-it.md",
+        "tutorials/list-abstraction/checkpoint-manage-complexity.md",
+        "tutorials/list-abstraction/bonus-shopping-list.md"
+    ],
+    "preferredEditor": "pyprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
